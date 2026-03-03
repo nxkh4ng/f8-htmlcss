@@ -1,6 +1,6 @@
 :root {
-    --header-bg: #10375C;
-    --logo-bg: #2E80CE;
+    --header-bg: #10375c;
+    --logo-bg: #2e80ce;
     --fg: #ffffff;
 }
 html {
@@ -50,7 +50,7 @@ a {
         margin-left: 0.6em;
         line-height: 1.6em;
         color: var(--fg);
-        
+
         .brand {
             display: block;
             font-size: 1.8em;
@@ -64,8 +64,80 @@ a {
     }
 }
 
+.btn {
+    --height: 60px;
+    display: inline-block;
+    min-width: 205px;
+    height: var(--height);
+    line-height: var(--height);
+    border-radius: 99px;
+    font-size: 1.6rem;
+    font-weight: 400;
+    text-align: center;
+    color: var(--fg);
+    background: var(--logo-bg);
+}
+.btn:hover {
+    cursor: pointer;
+    opacity: 0.8;
+}
+
 /* Header */
 header {
-    min-height: 100vh;
+    min-height: calc(100vh - 30px);
+    padding-top: 30px;
     background: var(--header-bg);
+
+    .top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        nav ul {
+            display: flex;
+
+            .active::before {
+                position: relative;
+                top: -2px;
+                left: -8px;
+                content: "";
+                display: inline-block;
+                width: 6px;
+                height: 6px;
+                border-radius: 50%;
+                background: var(--fg);
+            }
+
+            a {
+                color: #c9d2da;
+                font-size: 1.6rem;
+                font-weight: 300;
+                padding: 4px 21px;
+            }
+
+            a:hover,
+            .active {
+                text-shadow: 1px 0 0 currentColor;
+                color: var(--fg);
+            }
+        }
+
+        .auth {
+            .login {
+                color: #c9d2da;
+                font-size: 1.6rem;
+                font-weight: 300;
+                padding: 4px 21px;
+
+                &:hover {
+                    text-shadow: 1px 0 0 currentColor;
+                    color: var(--fg);
+                }
+            }
+            .sign-up {
+                --height: 44px;
+                min-width: 104px;
+            }
+        }
+    }
 }
