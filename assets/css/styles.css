@@ -1,3 +1,71 @@
+:root {
+    --header-bg: #10375C;
+    --logo-bg: #2E80CE;
+    --fg: #ffffff;
+}
+html {
+    font-size: 62.5%;
+}
 body {
+    font-size: 1.6rem;
     font-family: "Sora", sans-serif;
+}
+
+/* Reuse Components */
+a {
+    text-decoration: none;
+}
+.container {
+    width: 1170px;
+    max-width: calc(100% - 48px);
+    margin: 0 auto;
+}
+.logo {
+    font-size: 1rem;
+    position: relative;
+    display: inline-flex;
+
+    .circle::before,
+    .circle::after {
+        content: "";
+        display: block;
+        border-radius: 50%;
+    }
+
+    .circle::before {
+        width: 3em;
+        height: 3em;
+        background: var(--logo-bg);
+    }
+    .circle::after {
+        width: 1.6em;
+        height: 1.6em;
+        position: absolute;
+        top: 1.1em;
+        left: 1.1em;
+        background: var(--fg);
+    }
+
+    .name {
+        margin-left: 0.6em;
+        line-height: 1.6em;
+        color: var(--fg);
+        
+        .brand {
+            display: block;
+            font-size: 1.8em;
+            font-weight: 400;
+        }
+        .brand-small {
+            float: right;
+            font-size: 1.2em;
+            font-weight: 300;
+        }
+    }
+}
+
+/* Header */
+header {
+    min-height: 100vh;
+    background: var(--header-bg);
 }
