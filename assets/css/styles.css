@@ -3,6 +3,8 @@
     --logo-bg: #2e80ce;
     --fg: #ffffff;
     --fg2: #c9d2da;
+    --desc: #575f66;
+    --icon-bg: #eff6fd;
 }
 html {
     font-size: 62.5%;
@@ -81,6 +83,21 @@ a {
 .btn:hover {
     cursor: pointer;
     opacity: 0.8;
+}
+
+.section-heading {
+    font-weight: 600;
+    font-size: 5rem;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    color: var(--header-bg);
+}
+.section-desc {
+    margin-top: 18px;
+    font-weight: 300;
+    font-size: 1.8rem;
+    line-height: 1.67;
+    color: var(--desc);
 }
 
 /* Header */
@@ -209,6 +226,89 @@ header {
                     border-bottom-left-radius: 0;
                 }
             }
+        }
+    }
+}
+
+/* Services */
+.services {
+    padding: 170px 0;
+
+    .section-heading,
+    .section-desc {
+        text-align: center;
+    }
+    .section-desc {
+        width: 468px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .info {
+        margin-top: 70px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        img {
+            width: 570px;
+            height: 570px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        .item {
+            display: flex;
+            width: 470px;
+            padding: 22px;
+            background: var(--fg);
+            border-radius: 10px;
+            transition: 0.25s;
+
+            &:hover {
+                position: relative;
+                box-shadow: 0px 14px 28px 0px #0000000d;
+
+                .icon {
+                    background: var(--logo-bg);
+                    color: var(--fg);
+                }
+            }
+
+            .icon {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                flex-shrink: 0;
+                width: 60px;
+                height: 60px;
+                border-radius: 50%;
+                background: var(--icon-bg);
+                color: var(--header-bg);
+                box-shadow: 0px 8px 16px 0px #0000000d;
+            }
+
+            .body {
+                margin-left: 19px;
+
+                h3 {
+                    font-weight: 600;
+                    font-size: 1.8rem;
+                    line-height: 1.27;
+                    color: var(--header-bg);
+                }
+                p {
+                    margin-top: 8px;
+                    font-weight: 300;
+                    font-size: 1.6rem;
+                    line-height: 1.75;
+                    color: var(--desc);
+                }
+            }
+        }
+
+        a {
+            margin-top: 55px;
         }
     }
 }
