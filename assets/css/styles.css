@@ -2,6 +2,7 @@
     --header-bg: #10375c;
     --logo-bg: #2e80ce;
     --fg: #ffffff;
+    --fg2: #c9d2da;
 }
 html {
     font-size: 62.5%;
@@ -123,11 +124,14 @@ header {
         }
 
         .auth {
+            display: flex;
+            align-items: center;
             .login {
-                color: #c9d2da;
+                color: var(--fg2);
                 font-size: 1.6rem;
                 font-weight: 300;
                 padding: 4px 21px;
+                margin-right: 7px;
 
                 &:hover {
                     text-shadow: 1px 0 0 currentColor;
@@ -137,6 +141,73 @@ header {
             .sign-up {
                 --height: 44px;
                 min-width: 104px;
+            }
+        }
+    }
+
+    .hero {
+        margin-top: 76px;
+        display: flex;
+        align-items: center;
+
+        .content {
+            flex-shrink: 0;
+            width: 44%;
+
+            h1 {
+                font-size: 7rem;
+                font-weight: 600;
+                line-height: 1.14;
+                letter-spacing: -0.02em;
+                color: var(--fg);
+            }
+            p {
+                margin-top: 22px;
+                font-weight: 300;
+                font-size: 1.8rem;
+                line-height: 1.67;
+                color: var(--fg2);
+            }
+            .cta {
+                margin-top: 38px;
+                display: flex;
+                align-items: center;
+
+                span {
+                    font-size: 1.8rem;
+                    line-height: 1.67;
+                    color: var(--fg);
+                    margin-left: 38px;
+                }
+            }
+        }
+
+        .media {
+            flex-grow: 1;
+
+            figure {
+                display: flex;
+                align-items: center;
+                justify-content: flex-end;
+
+                img {
+                    width: 330px;
+                    height: 540px;
+                    border-radius: 6px;
+                    object-fit: cover;
+                }
+
+                img:first-child {
+                    z-index: 1;
+                    margin-right: -6px;
+                }
+
+                img:last-child {
+                    width: 210px;
+                    height: 410px;
+                    border-top-left-radius: 0;
+                    border-bottom-left-radius: 0;
+                }
             }
         }
     }
