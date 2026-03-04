@@ -497,3 +497,43 @@ header {
         }
     }
 }
+
+/* CTA */
+.cta {
+    margin-top: 180px;
+
+    .inner {
+        background: var(--logo-bg);
+        border-radius: 4px;
+        padding: 0 70px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        figure img {
+            display: block;
+            margin-top: -95px;
+            width: 284px;
+            height: 522px;
+            object-fit: cover;
+        }
+
+        .content {
+            max-width: 586px;
+
+            h2 {
+                color: var(--fg);
+                width: 489px;
+            }
+            p {
+                width: 586px;
+                color: var(--fg);
+            }
+            .row {
+                margin-top: 38px;
+                display: flex;
+                gap: 28px;
+            }
+        }
+    }
+}
