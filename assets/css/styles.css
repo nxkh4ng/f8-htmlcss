@@ -544,7 +544,7 @@ header {
 /* News */
 .news {
     margin-top: 85px;
-    padding: 85px 0;
+    padding-top: 85px;
 
     .container {
         display: flex;
@@ -622,5 +622,36 @@ header {
                 }
             }
         }
+    }
+}
+
+/* Appointment */
+.appointment {
+    padding: 170px 0;
+
+    .container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        background: var(--work-bg);
+        padding: 100px 0;
+    }
+
+    h2 {
+        width: 813px;
+    }
+    span {
+        margin-top: 18px;
+        width: 136px;
+        height: 2px;
+        background: var(--logo-bg);
+    }
+    p {
+        width: 617px;
+        text-align: center;
+        font-size: 1.6rem;
+    }
+    a {
+        margin-top: 38px;
     }
 }
