@@ -8,6 +8,7 @@
     --work-bg: #f6fbff;
     --border-bg: #eaf6ff;
     --border-card: #e8ebee;
+    --footer-desc: #a9b3bb;
 }
 html {
     font-size: 62.5%;
@@ -21,12 +22,17 @@ body {
 a {
     text-decoration: none;
 }
+input, textarea, select, button {
+    font-family: inherit;
+    font-size: inherit;
+}
 .container {
     width: 1170px;
     max-width: calc(100% - 48px);
     margin: 0 auto;
 }
 .logo {
+    font-family: "Sora", sans-serif;
     font-size: 1rem;
     position: relative;
     display: inline-flex;
@@ -82,6 +88,8 @@ a {
     text-align: center;
     color: var(--fg);
     background: var(--logo-bg);
+    outline: none;
+    border: none;
 }
 .btn:hover {
     cursor: pointer;
@@ -653,5 +661,123 @@ header {
     }
     a {
         margin-top: 38px;
+    }
+}
+
+/* Footer */
+footer {
+    font-family: "Open Sans", sans-serif;
+    background: var(--header-bg);
+    .content {
+        padding-top: 100px;
+        display: grid;
+        grid-template-columns: 1fr 0.4fr 0.4fr 1fr;
+        column-gap: 78px;
+
+        h2 {
+            margin-bottom: 20px;
+            font-weight: 600;
+            font-size: 1.6rem;
+            line-height: 1.75;
+            color: var(--fg);
+        }
+
+        .desc {
+            margin-top: 21px;
+            width: 336px;
+            font-size: 1.6rem;
+            line-height: 1.75;
+            color: var(--footer-desc);
+        }
+
+        ul {
+            margin-bottom: 28px;
+        }
+
+        li {
+            margin-bottom: 10px;
+
+            &:last-child {
+                margin-bottom: 0;
+            }
+
+            a {
+                color: var(--footer-desc);
+                font-size: 1.4rem;
+                line-height: 1.86;
+                white-space: nowrap;
+
+                &:hover {
+                    text-decoration: underline;
+                }
+            }
+        }
+
+        .social {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 28px;
+
+            .icon {
+                width: 32px;
+                height: 32px;
+                border-radius: 50%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                background: var(--fg);
+                color: var(--logo-bg);
+                transition: 0.25s;
+
+                &:hover {
+                    color: var(--fg);
+                    background: var(--logo-bg);
+                }
+            }
+        }
+
+        form {
+            margin-top: 10px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+
+            input {
+                background: none;
+                outline: none;
+                border: 1px solid #406181;
+                border-radius: 4px;
+                width: 212px;
+                height: 46px;
+                padding: 0 10px;
+                color: var(--fg);
+
+                &::placeholder {
+                    color: #9ca8b1;
+                    font-size: 1.4rem;
+                    line-height: 1.86;
+                }
+            }
+
+            button {
+                --height: 46px;
+                min-width: 108px;
+                border-radius: 4px;
+                font-size: 1.4rem;
+            }
+        }
+    }
+
+    .copyright {
+        border-top: 1px solid #406181;
+        padding: 28px 0 42px;
+        text-align: center;
+
+        p {
+            color: #AAB3BA;
+            font-size: 1.4rem;
+            line-height: 1.86;
+        }
     }
 }
